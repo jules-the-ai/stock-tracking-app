@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stock-tracking-app"
+version = "0.1.0"
+description = "Terminal stock tracking app using free historical market data APIs"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Jules" }]
+license = "MIT"
+keywords = ["stocks", "terminal", "cli", "stooq", "yahoo-finance"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = []
+
+[project.scripts]
+stock-tracker = "stock_tracker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["stock_tracker*"]
